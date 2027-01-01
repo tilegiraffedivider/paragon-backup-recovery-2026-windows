@@ -1,0 +1,3 @@
+SUBDIRS = src lib include doc
+EXTRA_DIST = NEWS AUTHORS INSTALL
+ACLOCAL_AMFLAGS = -I autotools

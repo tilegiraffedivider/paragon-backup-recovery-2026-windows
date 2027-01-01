@@ -1,0 +1,7 @@
+Build steps
+===========
+
+1. fetch submodules if any
+2. run ./bootstrap
+3. ./configure --prefix=/usr
+4. make
